@@ -5,7 +5,7 @@ React + Vite starter with Tailwind CSS, `@solana/react-hooks`, and an Anchor vau
 ## Getting Started
 
 ```shell
-npx -y create-solana-dapp@latest -t solana-foundation/templates/kit/template_codespaces
+npx -y create-solana-dapp@latest -t solana-foundation/templates/kit/eventfi-app
 ```
 
 ```shell

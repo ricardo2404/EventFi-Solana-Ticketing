@@ -1,5 +1,5 @@
 {
-  "name": "template_codespaces",
+  "name": "eventfi-app",
   "scripts": {
     "anchor-build": "cd anchor && anchor build",
     "anchor-test": "cd anchor && anchor test --skip-deploy",
@@ -28,33 +28,22 @@
   "type": "module",
   "dependencies": {
     "@coral-xyz/anchor": "^0.32.1",
-    "@metaplex-foundation/js": "^0.20.1",
     "@solana/client": "^1.2.0",
     "@solana/kit": "^5.1.0",
     "@solana/react-hooks": "^1.1.5",
-    "@solana/wallet-adapter-base": "^0.9.27",
-    "@solana/wallet-adapter-react": "^0.15.39",
-    "@solana/wallet-adapter-react-ui": "^0.9.39",
     "@tailwindcss/vite": "^4",
-    "bn.js": "^5.2.3",
     "buffer": "^6.0.3",
-    "crypto-browserify": "^3.12.1",
-    "firebase": "^12.11.0",
-    "framer-motion": "^12.38.0",
-    "html5-qrcode": "^2.3.8",
-    "lucide-react": "^0.577.0",
-    "qrcode.react": "^4.2.0",
+    "js-sha256": "^0.11.1",
     "react": "^19.2.0",
     "react-dom": "^19.2.0",
-    "stream-browserify": "^3.0.0",
-    "stream-http": "^3.2.0",
     "tailwindcss": "^4"
   },
   "devDependencies": {
     "@codama/nodes-from-anchor": "^1.3.8",
     "@codama/renderers-js": "^1.5.5",
     "@eslint/js": "^9.35.0",
-    "@types/node": "^20",
+    "@solana/web3.js": "^1.98.4",
+    "@types/node": "^20.19.37",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "@vitejs/plugin-react": "^5.0.3",
@@ -66,7 +55,6 @@
     "prettier": "^3.6.2",
     "typescript": "^5",
     "typescript-eslint": "^8.44.0",
-    "vite": "^7.1.6",
-    "vite-plugin-node-polyfills": "^0.25.0"
+    "vite": "^7.1.6"
   }
 }

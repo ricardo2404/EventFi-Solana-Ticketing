@@ -24,7 +24,7 @@ import {
 } from "../instructions";
 
 export const VAULT_PROGRAM_ADDRESS =
-  "DMLD7zoMg5AZYk57CRdFsmhvGNaRYNpcNyXoxX9F4fEi" as Address<"DMLD7zoMg5AZYk57CRdFsmhvGNaRYNpcNyXoxX9F4fEi">;
+  "5h8qNVKFsdv2dBd49YiKUBKZgi3k5LYhxJHYGsDHQ34G" as Address<"5h8qNVKFsdv2dBd49YiKUBKZgi3k5LYhxJHYGsDHQ34G">;
 
 export enum VaultInstruction {
   Deposit,
@@ -63,7 +63,7 @@ export function identifyVaultInstruction(
 }
 
 export type ParsedVaultInstruction<
-  TProgram extends string = "DMLD7zoMg5AZYk57CRdFsmhvGNaRYNpcNyXoxX9F4fEi",
+  TProgram extends string = "5h8qNVKFsdv2dBd49YiKUBKZgi3k5LYhxJHYGsDHQ34G",
 > =
   | ({
       instructionType: VaultInstruction.Deposit;
